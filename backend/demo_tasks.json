@@ -1,0 +1,42 @@
+[
+  {
+    "id": "demo-001",
+    "title": "Set up project repository",
+    "description": "Initialize Git repository and push to GitHub with proper README",
+    "status": "done",
+    "created_at": "2024-01-15T10:00:00",
+    "updated_at": "2024-01-15T11:30:00"
+  },
+  {
+    "id": "demo-002", 
+    "title": "Design user interface mockups",
+    "description": "Create wireframes and design system for the task board interface",
+    "status": "doing",
+    "created_at": "2024-01-15T09:00:00",
+    "updated_at": "2024-01-15T14:20:00"
+  },
+  {
+    "id": "demo-003",
+    "title": "Implement drag and drop functionality",
+    "description": "Add @dnd-kit integration for moving tasks between columns",
+    "status": "todo",
+    "created_at": "2024-01-15T08:30:00",
+    "updated_at": "2024-01-15T08:30:00"
+  },
+  {
+    "id": "demo-004",
+    "title": "Add AI task enhancement features",
+    "description": "Integrate OpenAI API for task rewriting, summarization, and prioritization",
+    "status": "todo",
+    "created_at": "2024-01-15T08:00:00",
+    "updated_at": "2024-01-15T08:00:00"
+  },
+  {
+    "id": "demo-005",
+    "title": "Write comprehensive documentation",
+    "description": "Create README with setup instructions, API docs, and usage examples",
+    "status": "todo",
+    "created_at": "2024-01-15T07:45:00",
+    "updated_at": "2024-01-15T07:45:00"
+  }
+]
